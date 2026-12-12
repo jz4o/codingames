@@ -1,2 +1,2 @@
-packaging==26.3
+packaging==26.4
 ruff==0.17.6
